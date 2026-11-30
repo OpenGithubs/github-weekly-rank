@@ -22,11 +22,12 @@ Firecrawl 面向需要使用实时网络信息的 AI 应用和智能体，提供
 | 演示地址 | https://firecrawl.dev/playground |
 | 视频介绍 | https://www.youtube.com/@Firecrawl_dev |
 | 相关讨论 | https://github.com/firecrawl/firecrawl/discussions |
-| 其���仓库 | [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)、[Firecrawl Skills](https://github.com/firecrawl/skills) |
+| 相关仓库 | [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)、[Firecrawl Skills](https://github.com/firecrawl/skills) |
 
 ## 🖼️ 项目图片
 
-<img width="1009" height="639" alt="image" src="https://github.com/user-attachments/assets/6a9fdd0c-96a8-4bc1-a4a6-a406a0256ea0" />
+<img width="630" height="358" alt="image" src="https://github.com/user-attachments/assets/cd686384-ff05-4b00-8b77-77f86ef20ed3" />
+
 
 ## 💡 使用心得
 
