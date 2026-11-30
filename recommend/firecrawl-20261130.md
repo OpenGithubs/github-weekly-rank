@@ -24,7 +24,7 @@ Firecrawl 面向需要使用实时网络信息的 AI 应用和智能体，提供
 | 相关讨论 | https://github.com/firecrawl/firecrawl/discussions |
 | 相关仓库 | [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)、[Firecrawl Skills](https://github.com/firecrawl/skills) |
 
-## 🖼️ 项目图片
+## 🖼️ 项目流程
 
 <img width="630" height="358" alt="image" src="https://github.com/user-attachments/assets/cd686384-ff05-4b00-8b77-77f86ef20ed3" />
 
