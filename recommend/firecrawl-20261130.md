@@ -22,70 +22,46 @@ Firecrawl 面向需要使用实时网络信息的 AI 应用和智能体，提供
 | 演示地址 | https://firecrawl.dev/playground |
 | 视频介绍 | https://www.youtube.com/@Firecrawl_dev |
 | 相关讨论 | https://github.com/firecrawl/firecrawl/discussions |
-| 其他仓库 | [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)、[Firecrawl Skills](https://github.com/firecrawl/skills) |
+| 其���仓库 | [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)、[Firecrawl Skills](https://github.com/firecrawl/skills) |
 
 ## 🖼️ 项目图片
 
 <img width="1009" height="639" alt="image" src="https://github.com/user-attachments/assets/6a9fdd0c-96a8-4bc1-a4a6-a406a0256ea0" />
 
-
 ## 💡 使用心得
 
 可先用 Playground 或 SDK 对少量页面验证抓取效果，再根据任务选择单页 Scrape、整站 Crawl 或 URL Map；如果需要将数据接入 AI 工作流，可评估 Markdown 与结构化 JSON 两种输出。项目同时提供云端和本地/自托管路径，选型时建议结合数据规模、部署维护成本、隐私要求以及网站访问规则综合考虑。
 
-## Firecrawl Local
+## Firecrawl Local：快速开始
 
-[Firecrawl Local](apps/local) scrapes, crawls and maps from your own machine without a database, queue or container, and it reaches Firecrawl Cloud when your AI agents need search or Alexandria. It installs from crates.io. You need Rust and a C compiler, which on macOS means `xcode-select --install` and on Debian or Ubuntu means `build-essential`.
+Firecrawl Local 可在本机抓取网页、爬取站点并发现 URL，无需数据库、队列或容器。安装需要 Rust 和 C 编译器；macOS 可先运行 `xcode-select --install`，Debian/Ubuntu 可安装 `build-essential`。
 
 ```bash
 cargo install firecrawl-local
-```
-
-If you don't have Rust, [Firecrawl Cloud](#firecrawl-cloud) runs the same scrape with nothing to build and no signup.
-
-```bash
-npx -y firecrawl-cli@latest scrape https://firecrawl.dev
-```
-
-Scrape a page and print its markdown.
-
-```bash
 firecrawl-local scrape https://firecrawl.dev --markdown
 ```
 
-Crawl a site and save one markdown file per page.
+常用命令：
 
 ```bash
+# 抓取页面并输出 Markdown
+firecrawl-local scrape https://firecrawl.dev --markdown
+
+# 爬取文档站，最多 50 页并保存到 ./pages
 firecrawl-local crawl https://docs.firecrawl.dev --limit 50 --out ./pages
-```
 
-List every URL on a site.
-
-```bash
+# 列出网站 URL
 firecrawl-local map https://firecrawl.dev
 ```
 
-Pages that need JavaScript render in the Chrome or Chromium already on your machine, and PDFs and Office documents are parsed locally too. Without a browser, static pages still work and a page that needed one comes back with a warning.
+### 接入 AI 工具或应用
 
-### Add it to your AI agent
-
-`init` finds Claude Code, Claude Desktop, Cursor, Windsurf, Gemini CLI and Codex on your machine and adds Firecrawl Local to each one as an MCP server. It backs up every config file first, and the MCP server itself needs Node.js 22 or newer.
-
-```bash
-firecrawl-local init
-```
-
-Restart your AI tool afterwards. Its scrape, crawl, map and batch scrape tools run on your machine, and the other Firecrawl tools go to Firecrawl Cloud.
-
-### Run the Firecrawl API on localhost
-
-`serve` answers the Firecrawl v2 API on port 3002, so code written for Firecrawl runs against it unchanged and local routes need no API key.
+- **接入 AI 工具（MCP）**：确保 Node.js 版本为 22 或更高，运行 `firecrawl-local init`，按提示配置后重启 AI 工具即可。初始化会备份现有配置。
+- **接入现有代码**：运行 `firecrawl-local serve` 启动本机 v2 API（默认端口 3002），再将 Firecrawl SDK 的 API URL 指向 `http://localhost:3002`；本地路由无需 API Key。
 
 ```bash
 firecrawl-local serve
 ```
-
-Point any Firecrawl SDK at it by setting the API URL.
 
 ```python
 from firecrawl import Firecrawl
@@ -94,6 +70,10 @@ app = Firecrawl(api_url="http://localhost:3002")
 print(app.scrape("https://firecrawl.dev").markdown)
 ```
 
-The [Firecrawl Local README](apps/local) covers every command and option, the security defaults for `serve` and running it in Docker. Move to [Firecrawl Cloud](#firecrawl-cloud) when you need structured JSON, Interact, the Agent or scale beyond one machine.
+不想安装 Rust 时，可直接用 Firecrawl Cloud CLI 快速体验：
 
----
+```bash
+npx -y firecrawl-cli@latest scrape https://firecrawl.dev
+```
+
+更多命令、配置选项及 `serve` 的安全说明见 [Firecrawl Local 文档](https://github.com/firecrawl/firecrawl/tree/main/apps/local)。需要结构化 JSON、页面交互、Agent 能力或超出单机规模时，可考虑 Firecrawl Cloud。
