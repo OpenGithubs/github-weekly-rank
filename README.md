@@ -2,7 +2,36 @@
 
 📅记录每周 Github 精选项目，每周一更新。
 
-## 一、期刊内容
+## 一、2026.12.27周榜开源榜单速览
+
+➡️ [查看2026.12.27周榜榜单](/2026/12/20261228.md) 
+
+| 排名        |  项目名          | Star⭐     | 上周增长量    |
+|------------|------------|---------------|---------------- |
+| 1 |  🏆[anthropics/rattle](https://github.com/anthropics/rattle)| 33.5k | 🔺26247 |
+| 2 |  [the-shop/mitnc](https://github.com/the-shop/mitnc)| 25.1k | 🔺13266 |
+| 3 |  [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)| 11.9k | 🔺9692 |
+| 4 |  [wrong-nebula/forma](https://github.com/wrong-nebula/forma)| 39.4k | 🔺7204 |
+| 5 |  [tiann/iDroid](https://github.com/tiann/iDroid)| 21.5k | 🔺5364 |
+| 6 |  [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)| 8.1k | 🔺4355 |
+| 7 |  [azakhary/humanoit](https://github.com/azakhary/humanoit)| 8k | 🔺4083 |
+| 8 |  [lymvista/DeskDive](https://github.com/lymvista/DeskDive)| 6.5k | 🔺3381 |
+| 9 |  [sai2fast/zword](https://github.com/sai2fast/zword)| 6.7k | 🔺3377 |
+| 10 |  [fursonek/smooth](https://github.com/fursonek/smooth)| 5.8k | 🔺3223 |
+| 11 |  [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)| 25.4k | 🔺3213 |
+| 12 |  [saadkamal/opensky](https://github.com/saadkamal/opensky)| 8.8k | 🔺3206 |
+| 13 |  [21ar/open-ui](https://github.com/21ar/open-ui)| 4.9k | 🔺2288 |
+| 14 |  [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)| 12.9k | 🔺2130 |
+| 15 |  [Bndrwe/bob](https://github.com/Bndrwe/bob)| 4.3k | 🔺1905 |
+| 16 |  [anomalyco/blood](https://github.com/anomalyco/blood)| 13.4k | 🔺1902 |
+| 17 |  [cursor/plugins](https://github.com/cursor/plugins)| 27.9k | 🔺1533 |
+| 18 |  [huamidev/GestaltX](https://github.com/huamidev/GestaltX)| 11.5k | 🔺1473 |
+| 19 |  [langbot-app/LangBot](https://github.com/langbot-app/LangBot)| 27.3k | 🔺1469 |
+| 20 |  [1jehuang/jcode](https://github.com/1jehuang/jcode)| 24.1k | 🔺1468 |
+
+**注**: 数据统计参见github:https://github.com/OpenGithubs/github-weekly-rank
+
+## 二、期刊汇总
 
 > 2027年度
 
@@ -82,7 +111,7 @@
 记录每周 Github 精选项目，每周一更新。
 欢迎投稿，推荐好的开源项目，请[提交 issue](https://github.com/OpenGithubs/weekly/issues)。
 
-## 二、关注社区
+## 三、关注社区
 
 - Discover社区: [https://discoverhub.cn](https://discoverhub.cn)
 - OpenGithub社区：https://open.itc.cn/
@@ -96,11 +125,11 @@
 , [Github月榜](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzUwOTU1MTQ3MQ==&action=getalbum&album_id=4065035174692438029#wechat_redirect)
 - **喜欢分享&关注开源, +微信: open_github**
 
-## 三、Star History
+## 四、Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=OpenGithubs/github-weekly-rank&type=Date)](https://star-history.com/#OpenGithubs/weekly&Date)
 
-## 四、更多期刊
+## 五、更多期刊
 
 - 周刊汇总：[Github精选开源项目周刊，每周一更新](https://github.com/OpenGithubs/weekly)
 - 月刊汇总：[Github精选开源项目月刊，每月30号更新](https://github.com/OpenGithubs/monthly)
