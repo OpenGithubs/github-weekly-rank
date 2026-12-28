@@ -2,6 +2,9 @@
 
 📅记录每周 Github 精选项目，每周一更新。
 
+- **开源项目推广**: [PR参与](https://github.com/OpenGithubs/weekly/blob/main/recommend-template.md)
+
+
 ## 一、2026.12.27周榜开源榜单速览
 
 ➡️ [查看2026.12.27周榜榜单](/2026/12/20261228.md) 
@@ -18,16 +21,6 @@
 | 8 |  [lymvista/DeskDive](https://github.com/lymvista/DeskDive)| 6.5k | 🔺3381 |
 | 9 |  [sai2fast/zword](https://github.com/sai2fast/zword)| 6.7k | 🔺3377 |
 | 10 |  [fursonek/smooth](https://github.com/fursonek/smooth)| 5.8k | 🔺3223 |
-| 11 |  [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)| 25.4k | 🔺3213 |
-| 12 |  [saadkamal/opensky](https://github.com/saadkamal/opensky)| 8.8k | 🔺3206 |
-| 13 |  [21ar/open-ui](https://github.com/21ar/open-ui)| 4.9k | 🔺2288 |
-| 14 |  [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)| 12.9k | 🔺2130 |
-| 15 |  [Bndrwe/bob](https://github.com/Bndrwe/bob)| 4.3k | 🔺1905 |
-| 16 |  [anomalyco/blood](https://github.com/anomalyco/blood)| 13.4k | 🔺1902 |
-| 17 |  [cursor/plugins](https://github.com/cursor/plugins)| 27.9k | 🔺1533 |
-| 18 |  [huamidev/GestaltX](https://github.com/huamidev/GestaltX)| 11.5k | 🔺1473 |
-| 19 |  [langbot-app/LangBot](https://github.com/langbot-app/LangBot)| 27.3k | 🔺1469 |
-| 20 |  [1jehuang/jcode](https://github.com/1jehuang/jcode)| 24.1k | 🔺1468 |
 
 **注**: 数据统计参见github:https://github.com/OpenGithubs/github-weekly-rank
 
