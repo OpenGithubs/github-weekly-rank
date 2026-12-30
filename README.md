@@ -1,9 +1,14 @@
+<img width="2756" height="738" alt="image" src="https://github.com/user-attachments/assets/7e8606e9-e97a-4f91-a493-cc89eaaded64" />
+
+➡️ [进入**OpenGithub社区**](https://opengithub.cn/)
+
 # 期刊汇总
-
 📅记录每周 Github 精选项目，每周一更新。
-
 - **开源项目推广**: [PR参与](https://github.com/OpenGithubs/weekly/blob/main/recommend-template.md)
 
+<img width="2736" height="1444" alt="image" src="https://github.com/user-attachments/assets/ae4961f6-42ab-47b5-b0a3-156d382d8d6a" />
+
+➡️[查看Github榜单](https://opengithub.cn/#rank)
 
 ## 一、2026.12.27周榜开源榜单速览
 
